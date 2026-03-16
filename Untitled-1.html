@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leonardo da Vinci - O Gênio Renascentista</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.8;
+            color: #2c3e50;
+            background-color: #ecf0f1;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #8b4513 0%, #d4a574 100%);
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            font-style: italic;
+        }
+        
+        nav {
+            background-color: #34495e;
+            padding: 1.2rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1.5rem;
+            transition: color 0.3s;
+            font-weight: 600;
+        }
+        
+        nav a:hover {
+            color: #f39c12;
+        }
+        
+        main {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        
+        section {
+            background: white;
+            padding: 2.5rem;
+            margin: 2rem 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-left: 5px solid #8b4513;
+        }
+        
+        section h2 {
+            color: #8b4513;
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+            border-bottom: 3px solid #d4a574;
+            padding-bottom: 0.8rem;
+        }
+        
+        section h3 {
+            color: #34495e;
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+        }
+        
+        ul, ol {
+            margin-left: 2rem;
+            margin-top: 1rem;
+        }
+        
+        li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .timeline {
+            border-left: 3px solid #8b4513;
+            padding-left: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .timeline-item {
+            margin-bottom: 2rem;
+            position: relative;
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -2.8rem;
+            top: 0.3rem;
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background-color: #8b4513;
+        }
+        
+        .timeline-item strong {
+            color: #8b4513;
+        }
+        
+        footer {
+            background-color: #34495e;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Leonardo da Vinci</h1>
+        <p>"Aprender nunca esgota a mente"</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Leonardo_da_Vinci_-_Portrait_of_a_Musician.jpg/220px-Leonardo_da_Vinci_-_Portrait_of_a_Musician.jpg" 
+             alt="Retrato de Leonardo da Vinci" 
+             style="width: 200px; height: auto; border-radius: 10px; margin-top: 1rem; box-shadow: 0 4px 8px rgba(0,0,0,0.3);">
+    </header>
+    
+    <!-- Menu de navegação -->
+    <nav>
+        <a href="#vida">Vida</a>
+        <a href="#obras">Obras</a>
+        <a href="#invencoes">Invenções</a>
+        <a href="#legado">Legado</a>
+    </nav>
+    
+    <!-- Conteúdo principal -->
+    <main>
+        <!-- Seção Vida -->
+        <section id="vida">
+            <h2>Sua Vida</h2>
+            <p>Leonardo da Vinci (1452-1519) foi um dos maiores gênios da história da humanidade. Nascido em Vinci, uma pequena cidade perto de Florença, Itália, durante o Renascimento italiano, Leonardo se destacou como pintor, escultor, arquiteto, cientista, matemático, inventtor e anatomista.</p>
+            
+            <h3>Os Primeiros Anos</h3>
+            <p>Leonardo era um filho ilegítimo de Ser Piero da Vinci, um tabelião, e de uma camponesa. Por ser ilegítimo, não recebeu educação formal tradicional, mas isso não o impediu de desenvolver sua genialidade. Aos 14 anos, foi aprendiz do famoso artista florentino Andrea del Verrocchio, um dos mestres mais importantes da Renascença.</p>
+            
+            <h3>Cronologia da Vida</h3>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <strong>1452</strong> - Nasce em Vinci, Itália
+                </div>
+                <div class="timeline-item">
+                    <strong>1466-1477</strong> - Aprendiz de Andrea del Verrocchio em Florença
+                </div>
+                <div class="timeline-item">
+                    <strong>1476-1482</strong> - Trabalha como artista e engenheiro em Florença
+                </div>
+                <div class="timeline-item">
+                    <strong>1482-1499</strong> - Trabalha para Ludovico Sforza em Milão
+                </div>
+                <div class="timeline-item">
+                    <strong>1499-1506</strong> - Volta para Florença e trabalha para diversos patronos
+                </div>
+                <div class="timeline-item">
+                    <strong>1506-1513</strong> - Trabalha em Milão e Roma
+                </div>
+                <div class="timeline-item">
+                    <strong>1516-1519</strong> - Vai para a França, convidado pelo Rei Francisco I
+                </div>
+                <div class="timeline-item">
+                    <strong>1519</strong> - Falece em Amboise, França
+                </div>
+            </div>
+        </section>
+        
+        <!-- Seção Obras -->
+        <section id="obras">
+            <h2>Suas Obras de Arte</h2>
+            <p>Leonardo deixou um legado artístico extraordinário. Embora tenha criado muitas obras, algumas de suas obras-primas são conhecidas em todo o mundo:</p>
+            
+            <h3>Principais Obras</h3>
+            <ul>
+                <li>
+                    <strong>Mona Lisa (1503-1519)</strong> - Talvez a obra de arte mais famosa do mundo. O retrato de Lisa Gherardini apresenta o enigmático sorriso que intriga observadores há séculos. Atualmente no Museu do Louvre em Paris.
+                </li>
+                <li>
+                    <strong>A Última Ceia (1495-1498)</strong> - Um afresco monumental que representa Jesus em sua última refeição com os apóstolos. Localizado no Refeitório do Convento de Santa Maria delle Grazie em Milão.
+                </li>
+                <li>
+                    <strong>The Virgin of the Rocks (1483-1486)</strong> - Uma pintura que retrata a Virgem Maria em uma caverna com Jesus e João Batista. Há duas versões desta obra.
+                </li>
+                <li>
+                    <strong>A Virgem e a Criança com Santa Ana (1501-1519)</strong> - Uma composição triangular que mostra a Virgem em uma paisagem idílica.
+                </li>
+                <li>
+                    <strong>São João Batista (1513-1516)</strong> - Um retrato misterioso do santo com um sorriso enigmático, semelhante ao da Mona Lisa.
+                </li>
+            </ul>
+            
+            <h3>O Homem Vitruviano - Obra Ícone</h3>
+            <p>Uma das obras mais famosas de Leonardo, criada por volta de 1490. Este desenho representa as proporções ideais do corpo humano baseado nos escritos do arquiteto romano Vitruvio. O homem está inscrito em um círculo e um quadrado, simbolizando a harmonia entre o corpo humano e o universo.</p>
+            <div style="text-align: center; margin: 2rem 0;">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Da_Vinci_Vitruve_Luc_Viatour.jpg/500px-Da_Vinci_Vitruve_Luc_Viatour.jpg" 
+                     alt="O Homem Vitruviano de Leonardo da Vinci" 
+                     style="max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
+                <p style="font-style: italic; margin-top: 0.5rem; color: #8b4513;">O Homem Vitruviano - Símbolo da harmonia entre arte e ciência</p>
+            </div>
+            
+            <h3>Técnicas Inovadoras</h3>
+            <p>Leonardo revolucionou a pintura com suas técnicas:</p>
+            <ul>
+                <li><strong>Sfumato:</strong> Uma técnica de sombreamento suave que cria transições graduais entre cores e tons</li>
+                <li><strong>Perspectiva Linear:</strong> Uso matemático preciso da perspectiva para criar profundidade</li>
+                <li><strong>Modelagem Tonal:</strong> Uso maestral de luz e sombra para criar volume e dimensão</li>
+            </ul>
+        </section>
+        
+        <!-- Seção Invenções -->
+        <section id="invencoes">
+            <h2>Suas Invenções e Ideias</h2>
+            <p>Além de suas obras de arte, Leonardo foi um inventor prolífico e cientista. Seus cadernos contêm cerca de 13.000 páginas preenchidas com desenhos, diagramas e anotações sobre inventos e observações científicas.</p>
+            
+            <h3>Invenções e Conceitos Futuristas</h3>
+            <ul>
+                <li>
+                    <strong>Parafuso Aéreo (Helicóptero)</strong> - Em 1485, Leonardo desenhou máquinas voadoras sofisticadas, incluindo um conceito que antecipava o helicóptero moderno.
+                </li>
+                <li>
+                    <strong>Asa Delta</strong> - Designs para uma máquina voadora com asas que se aproximavam de um asa delta, baseados em estudos de pássaros.
+                </li>
+                <li>
+                    <strong>Pára-quedas</strong> - Concebeu um dispositivo cônico para quedas seguras muito antes do pára-quedas moderno.
+                </li>
+                <li>
+                    <strong>Tanque de Guerra</strong> - Desenhou uma máquina blindada com canhões, um conceito primitivo do tanque.
+                </li>
+                <li>
+                    <strong>Submarino</strong> - Propôs designs para um veículo subaquático para exploração e possível uso militar.
+                </li>
+                <li>
+                    <strong>Estudos de Anatomia</strong> - Realizou dissecações e criou detalhados desenhos anatômicos, muitos dos quais eram extraordinariamente precisos.
+                </li>
+                <li>
+                    <strong>Estudos de Hidráulica</strong> - Investigou o fluxo de água, projetou canais e máquinas hidráulicas.
+                </li>
+                <li>
+                    <strong>Mecanismos de Engrenagens</strong> - Desenhou sistemas complexos de engrenagens e transmissões.
+                </li>
+            </ul>
+            
+            <h3>Filosofia Científica</h3>
+            <p>Leonardo acreditava que a observação direta da natureza era fundamental. Seus cadernos mostram uma mente científica questionadora que se adiantou séculos em vários campos do conhecimento.</p>
+        </section>
+        
+        <!-- Seção Legado -->
+        <section id="legado">
+            <h2>Seu Legado</h2>
+            <p>Leonardo da Vinci faleceu em 2 de maio de 1519, em Amboise, na França, aos 67 anos. Embora tenha completado relativamente poucas obras em sua vida, seu impacto na arte, ciência e tecnologia é imensurável.</p>
+            
+            <h3>Influência Artística</h3>
+            <p>Leonardo estabeleceu novos padrões de excelência artística que influenciaram gerações de artistas. His técnicas de pintura, composição e uso de perspectiva se tornaram fundamentais para o treinamento artístico.</p>
+            
+            <h3>Pensamento Científico</h3>
+            <p>Seus desenhos técnicos e estudos científicos anteciparam desenvolvimentos tecnológicos em centenas de anos. Engenheiros e cientistas modernos continuam admirando a precisão e criatividade de suas ideias.</p>
+            
+            <h3>Símbolos de Gênio</h3>
+            <p>Leonardo se tornou o símbolo por excelência do "Homem Universal" - alguém cuja curiosidade intelectual e talento se estendem em múltiplas disciplinas. Ele representava o ideal renascentista:</p>
+            <ul>
+                <li>Curiosidade insaciável</li>
+                <li>Observação cuidadosa da natureza</li>
+                <li>Integração de arte e ciência</li>
+                <li>Busca contínua de conhecimento</li>
+                <li>Inovação e criatividade sem limites</li>
+            </ul>
+            
+            <h3>Palavras Famosas de Leonardo</h3>
+            <ul>
+                <li>"Aprender nunca esgota a mente"</li>
+                <li>"A observação é a chave de toda a educação"</li>
+                <li>"Simplificar é muito mais difícil do que complicar"</li>
+                <li>"Estudar a obra-prima do universo"</li>
+                <li>"Nada é impossível àquele que quer tentar"</li>
+            </ul>
+        </section>
+    </main>
+    
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2026 Leonardo da Vinci - O Gênio Renascentista. Conteúdo educacional.</p>
+        <p>Um tributo ao maior gênio da história</p>
+        <p><a href="https://spoti.fi/43GMZz5" target="_blank" style="color: #f39c12; text-decoration: none;">🎵 Ouça uma playlist inspirada em Leonardo da Vinci no Spotify</a></p>
+    </footer>
+</body>
+</html>
